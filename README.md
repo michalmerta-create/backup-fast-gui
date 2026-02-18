@@ -105,9 +105,3 @@ Build system: PyInstaller
 Platform: Windows
 
 Supports UNC paths (e.g. \\server\share)
-
-Designed for reliable NAS backups
-
-a more technical enterprise-style description
-
-or a slightly more product-marketing version
